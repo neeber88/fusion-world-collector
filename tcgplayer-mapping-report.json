@@ -161,6 +161,13 @@
       "unmatched": 4,
       "set_not_found": 0
     },
+    "FB12": {
+      "matched": 162,
+      "already_known": 0,
+      "ambiguous": 0,
+      "unmatched": 0,
+      "set_not_found": 0
+    },
     "SB01": {
       "matched": 0,
       "already_known": 2,
@@ -7236,6 +7243,6 @@
       "candidates": []
     }
   ],
-  "mapped": 1998,
+  "mapped": 2160,
   "review_count": 1320
 }
