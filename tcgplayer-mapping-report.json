@@ -162,8 +162,8 @@
       "set_not_found": 0
     },
     "FB12": {
-      "matched": 162,
-      "already_known": 0,
+      "matched": 0,
+      "already_known": 162,
       "ambiguous": 0,
       "unmatched": 0,
       "set_not_found": 0
