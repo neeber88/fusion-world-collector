@@ -39,7 +39,7 @@ for cardid,pid in ids.items():
     variants=all_prices.get(pid,[])
     by_subtype={}
     for p in variants:by_subtype.setdefault(str(p.get("subTypeName","")).lower(),[]).append(p)
-    if len(by_subtype)>1:
+    if len(variants)>1:
         ambiguous.append({"id":cardid,"productId":pid,"subtypes":list(by_subtype)})
         continue
     chosen=next(iter(by_subtype.values()))[0] if len(by_subtype)==1 else None
@@ -47,11 +47,18 @@ for cardid,pid in ids.items():
     if chosen and valid(chosen.get("marketPrice")):
         prices[cardid]={"amount":round(chosen["marketPrice"],2),"date":today,"product_id":pid,"url":url,"source":"TCGCSV / TCGplayer","price_type":"market"}
         continue
+    # A dated reference is a fallback only, never a current sale.
     ref=references.get(cardid)
     if ref and int(ref.get("product_id",0))==pid and valid(ref.get("amount")) and ref.get("date") and ref.get("source") and str(ref.get("url","")).startswith("https://"):
         prices[cardid]={"amount":round(ref["amount"],2),"date":ref["date"],"product_id":pid,"url":ref["url"],"source":ref["source"],"price_type":"dated_reference"}
         continue
     # Listing mid/low prices are not sale prices. Do not mix them into collection valuation.
+# Keep the last verified quote for the exact printing, even on partial refreshes.
+baseline=json.loads((ROOT/"price_tools/verified-price-baseline.json").read_text())["prices"]
+for key,item in baseline.items():
+    if ids.get(key)==item.get("product_id") and valid(item.get("amount")):
+        if key not in prices or prices[key].get("date","") < item["date"]:
+            prices[key]=dict(item,price_type="historical")
 # Restore dated fallback values for catalogued cards without a newer feed price.
 historical_path=ROOT/"historical-prices.json"
 if historical_path.exists():
@@ -60,15 +67,16 @@ if historical_path.exists():
     for key,item in historical.items():
         if key not in known_keys or not isinstance(item,dict) or not valid(item.get("amount")):continue
         expected=ids.get(key)
-        if expected and item.get("product_id") and int(item["product_id"])!=expected:continue
+        if not expected or int(item.get("product_id") or 0)!=expected:continue
         prices.setdefault(key,{**item,"source":item.get("source","2026-10-20 backup"),"price_type":"historical"})
 old_path=ROOT/"prices.json"
 if old_path.exists():
     old=json.loads(old_path.read_text())
     for key,value in old.get("prices",{}).items():
-        if key in {c["id"] for c in catalog.get("cards",[])} and isinstance(value,dict) and (not ids.get(key) or not value.get("product_id") or value.get("product_id")==ids[key]):
+        if key in ids and isinstance(value,dict) and value.get("product_id")==ids[key] and valid(value.get("amount")):
             # Existing undated prices are labelled historic, not refreshed market values.
-            prices.setdefault(key,{**value,"source":value.get("source","Previous import"),"price_type":value.get("price_type","historical")})
+            if key not in prices or value.get("date","") > prices[key].get("date",""):
+                prices[key]=dict(value,price_type="dated_reference" if value.get("price_type")=="dated_reference" else "historical")
 if not prices:raise RuntimeError("No valid prices; refusing empty feed")
 result={"kind":"fusion-world-market-prices","schema_version":1,"updated_at":today,"prices":prices,"stats":{"matched_product_ids":len(ids),"priced":len(prices),"ambiguous_prices":len(ambiguous),"unpriced_verified":len(ids)-len([k for k in ids if k in prices]),"references_used":sum(p.get("price_type")=="dated_reference" for p in prices.values())}}
 old_path.write_text(json.dumps(result,indent=2,ensure_ascii=False)+"\n")
