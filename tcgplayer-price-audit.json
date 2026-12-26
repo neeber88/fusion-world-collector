@@ -1,9 +1,565 @@
 {
-  "ambiguous": [],
+  "ambiguous": [
+    {
+      "id": "FB01-085#ALT-1",
+      "productId": 637496,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "FB01-088#ALT-2",
+      "productId": 637510,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "FB01-101#ALT-1",
+      "productId": 638937,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "FB01-103#ALT-1",
+      "productId": 638938,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "FB02-071#ALT-1",
+      "productId": 636321,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "FB03-032#ALT-3",
+      "productId": 637508,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "FB03-062#ALT-1",
+      "productId": 635604,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "FB03-075#ALT-3",
+      "productId": 638943,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "FB03-084#ALT-3",
+      "productId": 636325,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "FB03-099#ALT-1",
+      "productId": 637500,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "FB04-041#ALT-1",
+      "productId": 638944,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "FB04-060#ALT-5",
+      "productId": 638946,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "FB04-073#ALT-1",
+      "productId": 638949,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "FB04-088#ALT-1",
+      "productId": 635599,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "FB04-091#ALT-4",
+      "productId": 638950,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "FB04-096#ALT-1",
+      "productId": 638952,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "FB06-011#ALT-1",
+      "productId": 638956,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "FB06-014#ALT-1",
+      "productId": 636326,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "FB06-019#ALT-1",
+      "productId": 638957,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "FB06-024#ALT-1",
+      "productId": 637506,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "FB06-026#ALT-1",
+      "productId": 638960,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "FB06-027#ALT-1",
+      "productId": 638961,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "FB06-033#ALT-1",
+      "productId": 638962,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "FB06-035#ALT-1",
+      "productId": 637494,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "FB06-038#ALT-1",
+      "productId": 638964,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "FB06-039#ALT-1",
+      "productId": 638965,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "FB06-043#ALT-1",
+      "productId": 638966,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "FB06-044#ALT-1",
+      "productId": 638967,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "FB06-046#ALT-1",
+      "productId": 636319,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "FB06-102#ALT-1",
+      "productId": 638969,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "FB06-117#ALT-1",
+      "productId": 635608,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "FS05-05#ALT-2",
+      "productId": 636330,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-005#BASE",
+      "productId": 637628,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "SB01-006#BASE",
+      "productId": 637629,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-007#BASE",
+      "productId": 636318,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "SB01-008#BASE",
+      "productId": 637630,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "SB01-010#BASE",
+      "productId": 638979,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-011#BASE",
+      "productId": 635602,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-013#BASE",
+      "productId": 637507,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-014#BASE",
+      "productId": 637645,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-015#BASE",
+      "productId": 637644,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-016#BASE",
+      "productId": 636328,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "SB01-020#BASE",
+      "productId": 634538,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-021#BASE",
+      "productId": 637637,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-022#BASE",
+      "productId": 636320,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-024#BASE",
+      "productId": 634540,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-027#BASE",
+      "productId": 637497,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "SB01-028#BASE",
+      "productId": 637623,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-032#BASE",
+      "productId": 637640,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "SB01-035#BASE",
+      "productId": 637624,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-036#BASE",
+      "productId": 635598,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-037#BASE",
+      "productId": 639330,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "SB01-038#BASE",
+      "productId": 639331,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-040#BASE",
+      "productId": 635607,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "SB01-041#BASE",
+      "productId": 637501,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "SB01-042#BASE",
+      "productId": 637625,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-043#BASE",
+      "productId": 637641,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-044#BASE",
+      "productId": 639333,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "SB01-046#BASE",
+      "productId": 635606,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-047#BASE",
+      "productId": 637502,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-048#BASE",
+      "productId": 635601,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "SB01-049#BASE",
+      "productId": 637646,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "SB01-051#BASE",
+      "productId": 634536,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "SB01-052#BASE",
+      "productId": 637648,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "SB01-054#BASE",
+      "productId": 637639,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-055#BASE",
+      "productId": 637649,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-056#BASE",
+      "productId": 637503,
+      "subtypes": [
+        "holofoil",
+        "normal"
+      ]
+    },
+    {
+      "id": "SB01-058#BASE",
+      "productId": 637650,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    },
+    {
+      "id": "SB01-060#BASE",
+      "productId": 636329,
+      "subtypes": [
+        "normal",
+        "holofoil"
+      ]
+    }
+  ],
   "missing": [
     "E-08#BASE",
     "E-09#BASE",
+    "E-10#BASE",
     "E-104#BASE",
+    "E-109#ALT-1",
+    "E-154#ALT-1",
     "E-161#BASE",
     "E-162#BASE",
     "E-163#BASE",
@@ -13,10 +569,113 @@
     "E-168#BASE",
     "E-169#BASE",
     "E-170#BASE",
+    "E-185#ALT-1",
+    "E-188#BASE",
     "E-29#BASE",
+    "E-36#ALT-1",
+    "E-37#ALT-1",
+    "E-43#ALT-1",
+    "E-44#ALT-1",
+    "E-46#ALT-1",
+    "E-47#ALT-1",
+    "E-48#ALT-1",
+    "E-50#ALT-1",
+    "E-52#ALT-1",
+    "E-53#ALT-1",
+    "E-55#ALT-1",
+    "E-56#ALT-1",
+    "E-57#ALT-1",
+    "E-59#ALT-1",
+    "E-61#ALT-1",
+    "E-62#ALT-1",
+    "E-64#ALT-1",
+    "E-66#ALT-1",
+    "E-68#ALT-1",
+    "E-69#ALT-1",
+    "E-70#ALT-1",
+    "E-71#ALT-1",
+    "E-72#ALT-1",
+    "E-74#ALT-1",
+    "E-75#ALT-1",
+    "E-76#ALT-1",
+    "E-77#ALT-1",
+    "E-78#ALT-1",
+    "E-80#ALT-1",
+    "E-82#ALT-1",
+    "E-84#ALT-1",
+    "E-85#ALT-1",
+    "E-86#ALT-1",
+    "E-88#ALT-1",
+    "E-90#ALT-1",
+    "E-97#ALT-1",
+    "E-99#ALT-1",
+    "FB01-007#ALT-3",
+    "FB01-015#ALT-2",
+    "FB01-016#ALT-2",
+    "FB01-037#ALT-1",
+    "FB01-081#ALT-1",
+    "FB01-085#ALT-1",
+    "FB01-088#ALT-2",
+    "FB01-101#ALT-1",
+    "FB01-103#ALT-1",
+    "FB01-129#ALT-2",
+    "FB01-129#ALT-3",
+    "FB01-129#ALT-4",
+    "FB01-136#ALT-1",
+    "FB02-012#ALT-2",
+    "FB02-029#ALT-3",
+    "FB02-040#ALT-1",
+    "FB02-071#ALT-1",
+    "FB03-018#ALT-1",
+    "FB03-032#ALT-3",
+    "FB03-036#ALT-1",
+    "FB03-062#ALT-1",
+    "FB03-066#ALT-1",
+    "FB03-071#ALT-1",
+    "FB03-075#ALT-3",
+    "FB03-084#ALT-3",
+    "FB03-099#ALT-1",
+    "FB04-041#ALT-1",
+    "FB04-042#ALT-3",
+    "FB04-060#ALT-5",
+    "FB04-072#ALT-1",
+    "FB04-073#ALT-1",
+    "FB04-088#ALT-1",
+    "FB04-089#ALT-1",
+    "FB04-091#ALT-4",
+    "FB04-092#ALT-1",
+    "FB04-096#ALT-1",
+    "FB04-129#ALT-3",
+    "FB05-062#ALT-1",
+    "FB05-119#ALT-4",
+    "FB06-011#ALT-1",
+    "FB06-014#ALT-1",
+    "FB06-019#ALT-1",
+    "FB06-024#ALT-1",
+    "FB06-025#ALT-3",
+    "FB06-026#ALT-1",
+    "FB06-027#ALT-1",
+    "FB06-033#ALT-1",
+    "FB06-035#ALT-1",
+    "FB06-038#ALT-1",
+    "FB06-039#ALT-1",
+    "FB06-043#ALT-1",
+    "FB06-044#ALT-1",
+    "FB06-046#ALT-1",
+    "FB06-061#ALT-1",
+    "FB06-102#ALT-1",
+    "FB06-117#ALT-1",
     "FB06-120#ALT-2",
+    "FB07-007#ALT-2",
+    "FB07-027#ALT-1",
     "FB07-121#ALT-2",
+    "FB07-121#ALT-3",
+    "FB07-121#ALT-4",
+    "FB07-121#ALT-5",
+    "FB09-037#ALT-2",
+    "FB09-060#ALT-2",
     "FB09-123#ALT-2",
+    "FB10-024#ALT-2",
     "FB10-121#ALT-2",
     "FB10-122#ALT-2",
     "FB11-121#ALT-2",
@@ -27,7 +686,58 @@
     "FB12-121#ALT-2",
     "FB12-122#ALT-2",
     "FB12-123#ALT-2",
+    "FP-001#ALT-1",
+    "FP-014#ALT-2",
+    "FP-015#ALT-2",
+    "FP-016#ALT-2",
+    "FP-022#ALT-3",
+    "FP-023#ALT-3",
+    "FP-058#ALT-1",
+    "FP-060#ALT-1",
+    "FP-061#ALT-1",
+    "FS02-10#ALT-4",
+    "FS04-09#ALT-3",
+    "FS04-11#ALT-2",
+    "FS05-05#ALT-2",
+    "FS07-06#ALT-2",
     "FS08-02#BASE",
-    "FS08-08#BASE"
+    "FS08-08#BASE",
+    "SB01-005#BASE",
+    "SB01-006#BASE",
+    "SB01-007#BASE",
+    "SB01-013#BASE",
+    "SB01-014#BASE",
+    "SB01-015#BASE",
+    "SB01-016#BASE",
+    "SB01-020#BASE",
+    "SB01-021#BASE",
+    "SB01-022#BASE",
+    "SB01-023#ALT-2",
+    "SB01-024#BASE",
+    "SB01-027#BASE",
+    "SB01-028#BASE",
+    "SB01-032#BASE",
+    "SB01-035#BASE",
+    "SB01-036#BASE",
+    "SB01-037#BASE",
+    "SB01-038#BASE",
+    "SB01-040#BASE",
+    "SB01-041#BASE",
+    "SB01-042#BASE",
+    "SB01-043#BASE",
+    "SB01-044#BASE",
+    "SB01-046#BASE",
+    "SB01-047#BASE",
+    "SB01-048#BASE",
+    "SB01-049#BASE",
+    "SB01-051#BASE",
+    "SB01-052#BASE",
+    "SB01-054#BASE",
+    "SB01-055#BASE",
+    "SB01-056#BASE",
+    "SB01-057#ALT-2",
+    "SB01-058#BASE",
+    "SB01-060#BASE",
+    "SB02-043#ALT-2"
   ]
 }
